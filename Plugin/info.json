@@ -1,0 +1,10 @@
+{
+  "identifier": "org.lingodock.bob.translate",
+  "name": "译桥 · LingoDock",
+  "summary": "通过本机 LingoDock 使用已授权的 ChatGPT 订阅。首次安装请使用完整测试包，完成登录和配对。",
+  "author": "LingoDock contributors",
+  "category": "translate",
+  "version": "0.1.0",
+  "minBobVersion": "1.19.0",
+  "options": []
+}
