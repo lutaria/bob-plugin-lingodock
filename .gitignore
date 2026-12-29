@@ -1,0 +1,8 @@
+.build/
+dist/
+.DS_Store
+*.log
+*.key
+*.bobplugin
+install.json
+.env*
